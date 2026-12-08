@@ -2,7 +2,8 @@
 
 A full-stack, modular web application built with **Python**, **Django**, **SQLite**, **Pandas**, **NumPy**, **Plotly**, and **Scikit-learn** to record, categorize, analyze, monitor, and predict travel expenses directly in **Google Chrome**.
 
-> **Credits:** Developed by **Human + AI** as a modular, full-stack MCA Semester 1 project combining relational SQLite persistence, interactive analytics, and Machine Learning budget estimation.
+> **Credits:** Developed by **Prajwal Gorde
+> ** as a modular, full-stack MCA Semester 1 project combining relational SQLite persistence, interactive analytics, and Machine Learning budget estimation.
 
 ---
 
@@ -188,7 +189,7 @@ Foreign keys are enforced on every connection via `PRAGMA foreign_keys = ON;`.
 
 ## 10. Credits & Future Enhancements
 
-- **Developed by:** Human + AI (collaborative software architecture, Django web interface, analytics, and ML pipeline).
+- **Developed by:** Prajwal Gorde (collaborative software architecture, Django web interface, analytics, and ML pipeline).
 - Multi-currency live exchange rate conversion via REST API.
 - OCR receipt scanning (`pytesseract`) to extract amounts and dates from uploaded bills.
 - User authentication with hashed passwords (`bcrypt`) for multi-user deployment.
