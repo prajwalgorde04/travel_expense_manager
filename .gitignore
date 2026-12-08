@@ -1,0 +1,21 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local SQLite database runtime files (keep schema & sample CSV tracked)
+data/*.db
+data/*.db-journal
+data/*.db-wal
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
